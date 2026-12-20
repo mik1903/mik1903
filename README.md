@@ -6,6 +6,10 @@ Full-stack & Unity developer building clean web applications, mobile tools, and 
 
 ## Featured Projects
 
+### [udan](https://github.com/mik1903/udan)
+**Udan POS** — A full-stack mobile & backend Point of Sale application with Android listener, Expo/EAS mobile app, and Supabase integration.
+- **Stack:** TypeScript, Mobile (EAS), Backend, Supabase
+
 ### [projects](https://github.com/mik1903/projects)
 **Projects & App Distribution Hub** — A central hub to showcase web applications and distribute Android APKs.
 - **Stack:** HTML, CSS, JavaScript
