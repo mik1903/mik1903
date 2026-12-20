@@ -53,6 +53,6 @@ Full-stack & Unity developer building clean web applications, mobile tools, and 
 ---
 
 ## Connect
-- **Website:** [mik1903.github.io/projects](https://mik1903.github.io/projects/)
+- **Portfolio:** [mik1903.github.io/projects/mihir-jariwala](https://mik1903.github.io/projects/mihir-jariwala/)
 - **GitHub:** [@mik1903](https://github.com/mik1903)
 - **Email:** mihirjariwala334@gmail.com
